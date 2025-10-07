@@ -4,7 +4,7 @@
 <div align="center">
   <img width="320" height="240" alt="SMB1R Screenshot" src="https://github.com/user-attachments/assets/89b8d9a5-55b9-406b-b5a1-fed73b15fbcc"/>
   <br/>
-  <figcaption>A few examples of custom characters made for SMB1R.</figcaption>
+  <figcaption><i>A few examples of custom characters made for SMB1R.</i></figcaption>
 </div>
 
 Creating a custom character is relatively simple on its own. But depending on your ambition, you can take custom characters very far and implement many additional features to diversify them. This guide will tell you everything you need to know, along with some extra details on advanced character creation.
