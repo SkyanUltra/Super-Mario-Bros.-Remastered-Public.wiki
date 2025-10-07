@@ -1,3 +1,4 @@
+# Overview
 Most resources in the game have their animations, textures, sounds, and more loaded through JSON files. These can be found everywhere, from something as basic as a Super Mushroom, to Mario himself. This page aims to serve as a guide to the format of these files, the purpose they serve and showcase what they can accomplish.
 ***
 ## Root Keys
