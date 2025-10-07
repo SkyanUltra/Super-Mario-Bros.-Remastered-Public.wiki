@@ -1,0 +1,96 @@
+# Overview
+As mentioned [here](https://github.com/JHDev2006/Super-Mario-Bros-Remastered/wiki/Resource-Packs#variations), there are MANY variation keys that can be defined, which will allow the game to pick which asset to use, depending on the current state of the game. Here is a comprehensive list of each variation key available, all its possible values and its default values which the game will fallback on, if the matching value is not present.
+
+# List of variation keys
+
+## Level Theme
+Chooses a key, based on the current level theme (Overworld, Underground, Desert, etc)
+* Default Value - `"default"`
+
+* Possible Values - `"default"`, `"Overworld"`, `"Underground"`, `"Desert"`, `"Snow"`, `"Jungle"`, `"Beach"`, `"Garden"`, `"Mountain"`, `"Skyland"`, `"Autumn"`, `"Pipeland"`, `"Space"`, `"Underwater"`, `"Volcano"`, `"Castle"`, `"CastleWater"`, `"Airship"`, `"Bonus"`
+
+* Example - `"variations": {"Overworld": {"source": "Goomba.png"}}`
+
+* Allows links - `true`
+
+
+## Theme Time
+Chooses a key, based on the time of day, the level uses ("Day" or "Night")
+* Default Value - `"Day"`
+
+* Possible Values - `"Day"`, `"Night"`
+
+* Example - `"variations": {"Day: {"source": "GoombaDay.png"}, "Night: {"source": "GoombaNight.png"}}`
+
+* Allows links - `true`
+
+
+## Campaign
+Chooses a key, based on the current campaign ("SMB1", "SMBLL", etc)
+* Default Value - `"SMB1"`
+
+* Possible Values - `"SMB1"`, `"SMBLL"`, `"SMBS"`, `"SMBANN"`
+
+* Example - `"variations": {"SMB1": {"source": "Goomba.png"}, "SMBANN": {"source": "DiscoGoomba.png"}}`
+
+* Allows links - `true`
+
+## Random
+Chooses one of the defined keys, at random **(REQUIRES THEM TO BE DEFINED AS AN ARRAY)**
+* Example - `"variations": {"choices": [ { "source": "Goomba1.png" }, { "source": "Goomba2.png" } ]`
+
+* Allows links - `false`
+
+## World Number
+Chooses a key, based on the current World number (World 1, World 2, etc)
+* Default Value - `"World1"`
+
+* Possible Values - `"World1"` all the way up to `"World13"`
+
+* Example - `"variations": {"World1": {"source": "GoombaButForWorld1.png"}, "World2": {"source": "GoombaButForWorld2Only.png"}}`
+
+* Allows links - `true`
+
+## Level Number
+Chooses a key, based on the current Level number (Level 1, Level 2, etc) 
+> **NOTE:** This is INDEPENDENT of World Number, so will count for ALL numbers with the specific level number `("Level1" = 1-1, 2-1, 3-1, 4-1, etc)`, if you want it to be for a specific level, combine World Number & Level Number together!
+
+* Default Value - `"Level1"`
+
+* Possible Values - `"Level1"`, `"Level2"`, `"Level3"`, `"Level4"`
+
+* Example - `"variations": {"World1": {"source": "GoombaButForWorld1.png"}, "World2": {"source": "GoombaButForWorld2Only.png"}}`
+
+* Allows links - `true`
+
+## Game mode
+Chooses a key, based on the current game mode (Story mode, Challenge Mode, You VS Boo, etc)
+* Default Value - `"GameMode:Default"`
+
+* Possible Values - `"GameMode:Default"`, `"GameMode:Campaign"`, `"GameMode:BooRace"`, `"GameMode:Challenge"`, `"GameMode:Marathon"`, `"GameMode:MarathonPractice"`, `"GameMode:LevelEditor"`, `"GameMode:CustomLevel"`, `"GameMode:Disco"` 
+
+* Example - `"variations": {"GameMode:Default": {"source": "Something.png"}, "GameMode:BooRace": {"source": "SomethingThatsForYouVsBooSpecificallyNothingIsComingToMindForAnExample.png"}}`
+
+* Allows links - `true`
+
+## Character
+Chooses a key, based on the current character being used (Supports Custom Characters)
+* Default Value - `"Character:Mario"`
+
+* Possible Values - `"Character:Mario"`, `"Character:Luigi"`, `"Character:Toad"`, `"Character:Toadette"` + (The folder name of any custom characters installed.)
+
+* Example - `"variations": {"Character:Mario": {"source": "Goomba.png"}, "Character:Luigi": {"source": "GoombaButForLuigi.png"}}`
+
+* Allows links - `true`
+
+## Race Boo
+Chooses a key, based on the colour of Boo you are racing against, in You VS. Boo.
+(0 = White, 1 = Green, 2 = Red, 3 = Black, 4 = Gold)
+
+* Default Value - `"RaceBoo:0"`
+
+* Possible Values - `"RaceBoo:0"`, `"RaceBoo:1"`,`"RaceBoo:2"`,`"RaceBoo:3"`,`"RaceBoo:4"`
+
+* Example - `"variations": {"RaceBoo:0": {"source": "WhiteBoo.png"}, "RaceBoo:1": {"source": "GreenBoo.png"}}`
+
+* Allows links - `true`
