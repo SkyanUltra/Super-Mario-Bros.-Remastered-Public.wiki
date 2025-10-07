@@ -5,7 +5,6 @@
   <img width="320" height="240" alt="SMB1R Screenshot" src="https://github.com/user-attachments/assets/e28afd48-44be-4b8f-8466-7475d0d3d4c8" />
   <br/>
   <figcaption><i>A Super Mario World inspired resource pack made for SMB1R.</i></figcaption>
-  <br/>
 </div>
 
 Resource packs are simple to setup once understood, and just require you to replace files contained within a folder, with anything inside that folder getting loaded in the place of the SMB1R's assets. Multiple resource packs to easily be loaded at once, making it easy to create modular packs meant to only change a few things, that people can mix and match with.
