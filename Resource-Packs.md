@@ -40,7 +40,7 @@ Inside of the root of your resource pack (referred to here as `ROOT`,) you may i
   - This file determines the pack's icon to represent it in the resource packs menu. This file can either be a `.png` file, or a `.gif` file, which allows you to animate it.
   - Can be any size you want, but a size such as 16x16, 32x32 or 64x64 is recommended.
 - Configuration (`ROOT/config.json`)
-  - customizable config file, which can be edited in game, allowing you to further customize how resource packs are used.
+  - This file is a customizable config file, which can be edited in game, allowing you to further customize how resource packs are used.
   - You can find additional information on this in the section for [[configuration|Resource Packs#Configuration]].
 
 ## Assets
@@ -68,8 +68,44 @@ Through editing these files though, you can achieve several different things, su
 To learn about how to edit these files, check the page on the [JSON Format](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/JSON-Format).
 
 > **NOTE:** It is _highly_ recommended that you have a basic understanding of the JSON format. If you'd like to learn about JSON files and how they work, we recommend [this guide](https://www.w3schools.com/js/js_json.asp). This page will cover some basics, but it will only serve to give you basic examples of what to do. It is also recommended you check the [variation keys](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys) which you can use, which will give you a better idea of what you can do to modify your character based on the states available.
+***
+# Configuration
+Resource packs are able to support configuration files, which allow the creator to set options up which can be edited by the user to use different settings. This opens the door for loads of customization, which can allow all sorts of things from toggleable elements to swappable character skins.
 
+To create a config file for your resource pack, create a file named `config.json` in the root of your resource pack, like so:
 
+<div align="center">
+  <img width="416" height="174" alt="Config File Demonstration" src="https://github.com/user-attachments/assets/541b2442-ee7a-4160-8196-b9cad8d519d8" />
+  <br/>
+  <figcaption><i>A demonstration for where <code>config.json</code> is meant to go.</i></figcaption>
+</div>
 
+Once you've done that, you will then need to set up your configuration options and the value keys that can be selected for them. Below is an example on how to format your `config.json` file:
+```
+{
+	"options": {
+		"Config Option 1": "Foo",
+		"Config Option 2": "So",
+		"Config Option 3": "On"
+	},
+	"value_keys": {
+		"Config Option 1": [
+			"Foo",
+			"Bar"
+		],
+		"Config Option 2": [
+			"So",
+			"Many",
+			"Options",
+			"Wow"
+		],
+		"Config Option 3": [
+			"You can make them long...",
+			"... just and they'll expand to compensate."
+		]
+	}
+}
+```
+Your options and their current values are sorted under the `options` key, where they will determine what options you can choose between. Below that, the `value_keys` key determines what values these options can be in an array of options that you can define.
 
-
+Once implemented, you can then use these configuration options as variation keys, such as `config:Config Option 1`. You can read more about how to utilize them [[here|Variation Keys#Config]].
