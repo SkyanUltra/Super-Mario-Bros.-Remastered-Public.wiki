@@ -41,7 +41,7 @@ Inside of the root of your resource pack (referred to here as `ROOT`,) you may i
   - Can be any size you want, but a size such as 16x16, 32x32 or 64x64 is recommended.
 - Configuration (`ROOT/config.json`)
   - customizable config file, which can be edited in game, allowing you to further customize how resource packs are used.
-  - You can find additional information on this in the section for [Configuration](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Resource-Packs#Configuration).
+  - You can find additional information on this in the section for [[configuration|Resource Packs#Configuration]].
 
 ## Assets
 SMB1R allows you to edit the large majority of its assets, which are found in certain folders. Below is just a basic list of some common places where you can find some of these sprites:
