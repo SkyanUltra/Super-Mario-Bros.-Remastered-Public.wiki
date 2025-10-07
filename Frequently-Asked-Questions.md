@@ -41,4 +41,4 @@ No. There are several reasons for this, but the main reason is that the classic 
 ## Why does this game have the Star of David in All Night Nippon Super Mario Bros.?
 That is a [Hiranya](https://www.mariowiki.com/Hiranya), a symbol popularized by a Japanese radio show which preceded _All Night Nippon_ on the same station is was hosted on, and has no connection to the Star of David.
 ***
-If you have any additional questions that were not answered by this, please reach out to us on our [Discord](https://discord.gg/fJ3BcJkQjj) for assistance and we will try to answer to the best of our abilities when we're available.
+If you have any additional questions that were not answered here, please reach out to us on our [Discord](https://discord.gg/fJ3BcJkQjj) for assistance and we will try to answer to the best of our abilities when we're available.
