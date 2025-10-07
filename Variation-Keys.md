@@ -41,11 +41,10 @@ Chooses a key, based on the current campaign ("SMB1", "SMBLL", etc)
 
 ## Random
 Chooses one of the defined keys listed in an array at random.
+> **IMPORTANT:** Each value must be defined in a `choices` array.
 - Example - `"variations": {"choices": [ { "source": "Goomba1.png" }, { "source": "Goomba2.png" } ]`
 
 - Allows links - `false`
-
-> **IMPORTANT:** Each value must be defined in a `choices` array.
 
 ## World Number
 Chooses a key, based on the current number of the world sequentially. (Worlds A-D are treated numerically, as well, starting with World A using `World10`, World B using `World11`, and so forth.)
