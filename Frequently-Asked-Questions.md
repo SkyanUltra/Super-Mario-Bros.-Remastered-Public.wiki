@@ -10,6 +10,9 @@ This page is meant to be a quick and simple resource for common questions that a
 
 To re-iterate, the SMB1R team **does not support piracy**. Our project requires you to provide your own legal copy of the Super Mario Bros., dumped through legal methods. Please do not ask us for or share illegally obtained ROM files with others.
 
+## Where can I find the snapshot builds for SMB1R?
+You can find snapshots for future versions on the [Discord](https://discord.gg/fJ3BcJkQjj) under #snapshot-builds in the SMB1R category.
+
 ## Where can I find mods for SMB1R?
 If you would like to install Custom Characters or Resource Packs and don't know where to look, visit the [GameBanana page](https://gamebanana.com/games/22798), which hosts the large majority of custom user-made content for Super Mario Bros. Remastered.
 
