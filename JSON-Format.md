@@ -67,6 +67,6 @@ _Example:_
 ```
 This example is being used in the context of the Goomba, and will use different sections of the Goomba's spritesheet depending on if the player is in an Overworld, Underground or Castle level.
 
-There are many different variations to choose from, and a full list can be found on the page for [Variation Keys](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys).
+There are many different variations to choose from, and a full list can be found on the page for [[Variation Keys]].
 
 > **IMPORTANT:** All JSON files _REQUIRE_ a variations root key, otherwise the game will not know where to look for its target asset!
