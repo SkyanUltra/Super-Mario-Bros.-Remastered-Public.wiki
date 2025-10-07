@@ -19,7 +19,7 @@ In order to install typical custom characters, do the following:
   - Windows: `%APPDATA%\SMB1R`
   - Mac: `~/Library/Application Support/SMB1R`
   - Linux: `~/SMB1R`
-  If you have portable mode enabled, the folders for your content should be present in the same folder as the executable for SMB1R itself.
+  > If you have portable mode enabled, the folders for your content should be present in the same folder as the executable for SMB1R itself.
 - Place the folder you extracted into your `custom_characters` folder.
 
 If you followed these steps correctly, you should have successfully installed a custom character and will see it appear in the character selection menu the next time you play the game!
