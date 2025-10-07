@@ -8,7 +8,7 @@ This page is meant to be a quick and simple resource for common questions that a
 3. Extract the NES folder from the dumper's directory. Do not touch your cartridge during the dumping process.
 4. After having Super Mario Bros. Remastered booted up, ensure that your ROM isn't stored in a compressed file (such as a `.zip` folder) and drag and drop your legally obtained NES file into the game. The ROM should be extracted and stored in the game's files for safe keeping, and you won't need to do this process again.
 
-To re-iterate, the SMB1R team **does not support piracy**. Our project requires you to provide your own legal copy of the Super Mario Bros., dumped through legal methods. Please do not ask for or share illegally obtained ROM files.
+To re-iterate, the SMB1R team **does not support piracy**. Our project requires you to provide your own legal copy of the Super Mario Bros., dumped through legal methods. Please do not ask us for or share illegally obtained ROM files with others.
 
 ## Where can I find mods for SMB1R?
 If you would like to install Custom Characters or Resource Packs and don't know where to look, visit the [GameBanana page](https://gamebanana.com/games/22798), which hosts the large majority of custom user-made content for Super Mario Bros. Remastered.
