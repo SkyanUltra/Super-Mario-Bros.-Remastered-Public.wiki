@@ -5,7 +5,7 @@ Some important things to list about variation keys:
 - Variation keys are only loaded when a _level loads_, or if your resource packs get refreshed. As such, every value here is static, and cannot track dynamic changes such as the player's power-up state, their coin count, and other such values which are prone to changing during a level.
 - Some variation keys support the ``link`` parameter. This parameter allows you to easily lead back to other variation keys you define in your JSON file, making it easier to manage multiple areas which use duplicate assets or parameters. 
 
-# List of variation keys
+# List of Variation Keys
 
 ## Level Theme
 Chooses a key, based on the current level theme (Overworld, Underground, Desert, etc)
