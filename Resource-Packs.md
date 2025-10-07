@@ -19,7 +19,7 @@ In order to install typical resource packs, do the following:
   - Windows: `%APPDATA%\SMB1R`
   - Mac: `~/Library/Application Support/SMB1R`
   - Linux: `~/SMB1R`
-  If you have portable mode enabled, the folders for your content should be present in the same folder as the executable for SMB1R itself.
+  > If you have portable mode enabled, the folders for your content should be present in the same folder as the executable for SMB1R itself.
 - Place the folder you extracted into your `resource_packs` folder.
 
 If you followed these steps correctly, you should have successfully installed a resource pack! It can then be enabled by entering the Options menu, and searching for the Resource Packs sub-category where it can be toggled (and configurated by pressing **Right** over the pack, if applicable.)
