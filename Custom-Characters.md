@@ -51,11 +51,11 @@ These JSON files affect much larger aspects of your characters. They can allow y
 
 To learn about how to edit these files, check the page on the [JSON Format](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/JSON-Format).
 
-> **NOTE:** It is _highly_ recommended that you have a basic understanding of the JSON format. If you'd like to learn about JSON files and how they work, we recommend [this guide](https://www.w3schools.com/js/js_json.asp). This page will cover some basics, but it will only serve to give you basic examples of what to do. It is also recommended you check the [variation keys](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys) which you can use, which will give you a better idea of what you can do to modify your character based on the states available.
+> **NOTE:** It is _highly_ recommended that you have a basic understanding of the JSON format. If you'd like to learn about JSON files and how they work, we recommend [this guide](https://www.w3schools.com/js/js_json.asp). This page will cover some basics, but it will only serve to give you basic examples of what to do. It is also recommended you check the list of [[variation keys|Variation Keys]] which you can use, which will give you a better idea of what you can do to modify your character based on the states available.
 
 > **NOTE:** You cannot use `config` related variation keys on custom characters on their own. They require the usage of a resource pack in order to detect configuration values.
 ***
 # Character Animation Keys
 Characters have a large amount of animation keys that can be accessed and given animation for various actions. Whilst some are required, others are optional and normally not seen in-game.
 
-You can find a list of every 
+You can find a list of every animation key that a character can use [[here|Character Animation Keys]].
