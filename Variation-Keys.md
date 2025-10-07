@@ -75,7 +75,7 @@ Chooses a key, based on the current Level number (Level 1, Level 2, etc)
 
 - Allows links - `true`
 
-### Room Type (1.0.2 only)
+### Room Type (Snapshot only)
 Chooses a key, based on the current type of room the player is occupying in a level. (Sub-levels, Bonus Rooms, etc.)
 - Default Value - `"MainRoom"`
 
