@@ -26,7 +26,12 @@ If you followed these steps correctly, you should have successfully installed a 
 ***
 # Creating Custom Characters
 Download this [template](https://github.com/user-attachments/files/22311811/CustomCharacterTemplate.zip) to get an idea of what a custom character folder looks like. When you open the folder, you should have these files:
-<img width="903" height="269" alt="image" src="https://github.com/user-attachments/assets/d5f7384b-f532-4ead-be0e-94d190c655aa" />
+
+<div align="center">
+  <img width="907" height="267" alt="Custom Character Template" src="https://github.com/user-attachments/assets/e5e8d0e4-cd96-4219-9179-03eb2ea3f873" />
+  <br/>
+  <figcaption><i>The custom character template folder, and its contents.</i></figcaption>
+</div>
 
 ## Textures
 Each of these files are important. Some are self-explanatory, such as `Small.png`, `Big.png` and `Fire.png`, which are the sprites your character can use in each respective power state. These get applied by their respective JSON files of the same name. (i.e. `Small.json`) Others are a bit more complex in how they function. Below is a quick explanation for the more confusing files:
