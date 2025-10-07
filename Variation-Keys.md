@@ -4,11 +4,12 @@
 Some important things to list about variation keys:
 - Variation keys are only loaded when a _level loads_, or if your resource packs get refreshed. As such, every value here is static, and cannot track dynamic changes such as the player's power-up state, their coin count, and other such values which are prone to changing during a level.
 - Some variation keys support the ``link`` parameter. This parameter allows you to easily lead back to other variation keys you define in your JSON file, making it easier to manage multiple areas which use duplicate assets or parameters. 
-## Level Keys
-These keys are all focused around the level the player is in.
 
 # List of Variation Keys
 Here is a comprehensive list of each variation key available, all its possible values and its default values which the game will fallback on, if the matching value is not present.
+
+## Level Keys
+These keys are all focused around the level the player is in.
 
 ### Level Theme
 Chooses a key, based on the current level theme (Overworld, Underground, Desert, etc)
@@ -74,7 +75,7 @@ Chooses a key, based on the current Level number (Level 1, Level 2, etc)
 
 - Allows links - `true`
 
-### Room Type
+### Room Type (1.0.2 only)
 Chooses a key, based on the current type of room the player is occupying in a level. (Sub-levels, Bonus Rooms, etc.)
 - Default Value - `"MainRoom"`
 
