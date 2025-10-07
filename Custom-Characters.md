@@ -3,6 +3,7 @@
 
 <div align="center">
   <img width="320" height="240" alt="SMB1R Screenshot" src="https://github.com/user-attachments/assets/89b8d9a5-55b9-406b-b5a1-fed73b15fbcc"/>
+  <br/>
   <figcaption>A few examples of custom characters made for SMB1R.</figcaption>
 </div>
 
