@@ -1,5 +1,5 @@
 # Overview
-Most resources in the game have their animations, textures, sounds, and more loaded through JSON files. These can be found everywhere, from something as basic as a Super Mushroom, to Mario himself. This page aims to serve as a guide to the format of these files, the purpose they serve and showcase what they can accomplish.
+Most resources in the game have their animations, textures, behavior and more loaded through the usage of JSON files. These can be found everywhere, from something as basic as a Super Mushroom, to Mario himself. This page aims to serve as a guide to the format of these files, the purposes they serve, and showcase examples of what they can accomplish.
 ***
 ## Root Keys
 JSON files are split up into 3 root keys: "properties", "variations", and "animations".
@@ -11,13 +11,13 @@ JSON files are split up into 3 root keys: "properties", "variations", and "anima
 
 * "animations" is used to define the various animations the entity can use. The player specifically has a few extra animations, which can be optionally added into the json file, however they are purely optional, and the player will use other animations if the optional animation in question, isnt available.
 
-### Properties
+## Properties
 Changing properties of an entity is quite easy, and is done by having the variable name be its key, with the value you want it to change to being its value.
 
 > Example - `"properties": { "can_air_turn": true, "JUMP_HEIGHT": 500 }` - allows the player sprite to turn while in the air, and makes the player jump SUPER high.
 
 
-### Variations
+## Variations
 Defining a variation is also super simple, and can allow for MANY different ideas, you can have multiple variations nested inside each other, in any order, and have certain variations link to others of the same type.
 
 There are many variations to choose from, the full list / usage can be found [here](https://github.com/JHDev2006/Super-Mario-Bros.-Remastered-Public/wiki/Variation-Keys).
